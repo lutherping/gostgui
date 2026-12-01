@@ -1,0 +1,8 @@
+GOST v3 Locked Runtime Binary
+==============================
+Module:         github.com/go-gost/gost/cmd/gost
+Commit/Version: v0.0.0-20261111101732-02d70cb1f68e (go-gost/x v0.28.1, go-gost/core v0.6.1)
+Target OS/Arch: windows/amd64
+Go Toolchain:   go1.26.11 windows/amd64
+SHA256:         0ef2c8121cfd73ee5b7930066db8a09c0341b9eb49767b6c7cc26f47170092fa
+Runtime Path:   %APPDATA%\GOST-Manager\runtime\gost.exe

@@ -1,0 +1,9 @@
+{
+  "monthly-10gb": {
+    "used": 0,
+    "limit": 10737418240,
+    "startsAt": 0,
+    "expiresAt": 0,
+    "updatedAt": 1795110250207558000
+  }
+}

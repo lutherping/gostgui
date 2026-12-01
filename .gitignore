@@ -1,0 +1,12 @@
+build/bin
+node_modules
+frontend/dist
+
+# Binaries / IDE / runtime data
+*.exe
+.idea/
+.vscode/
+*.db
+*.log
+.DS_Store
+Thumbs.db
